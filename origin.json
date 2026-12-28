@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "verifiedAt": "2026-12-28T14:13:52Z",
+  "verifiedAt": "2026-12-28T14:33:43Z",
   "version": "Alpha 0.1",
   "phase": "Application Development",
   "priorities": ["Refinement after the first internal review","Further complete lessons","Foundations for teacher and classroom tools"],
@@ -41,6 +41,7 @@
     { "id":"2026-12-28-history","date":"2026-12-28","release":"alpha-0.1","category":"progress","title":"Saved learning history","text":"Finished lessons, notes and projects are saved, listed and ready to be reopened.","status":"Completed","reached":{"progress":"In Development"} },
     { "id":"2026-12-28-privacy","date":"2026-12-28","release":"alpha-0.1","category":"security","title":"Student privacy and data protection","text":"Continued improvements to application security, student privacy and data protection.","status":"Completed","reached":{"security":"In Development"} },
     { "id":"2026-12-28-testing","date":"2026-12-28","release":"alpha-0.1","category":"testing","title":"First round of internal testing","text":"Saving, recovery, lesson rules, accessibility and layout were checked across three grade groups.","status":"Completed","reached":{"testing":"Internal Testing"} },
-    { "id":"2026-12-28-alpha","date":"2026-12-28","release":"alpha-0.1","category":"release","title":"Alpha 0.1 completed internally","text":"The first internal version of the application is packaged for Windows. It is not available to the public.","status":"Completed","reached":{} }
+    { "id":"2026-12-28-alpha","date":"2026-12-28","release":"alpha-0.1","category":"release","title":"Alpha 0.1 completed internally","text":"The first internal version of the application is packaged for Windows. It is not available to the public.","status":"Completed","reached":{} },
+    { "id":"2026-12-28-our-purpose-film-published","date":"2026-12-28","release":"alpha-0.1","category":"release","title":"Our Purpose film published","text":"A new film for families and schools explains what ORIGIN is being built to do.","status":"Completed","reached":{} }
   ]
 }
