@@ -1,27 +1,29 @@
 {
   "schema": 2,
-  "verifiedAt": "2026-12-28T14:33:43Z",
-  "version": "Alpha 0.1",
-  "phase": "Application Development",
-  "priorities": ["Refinement after the first internal review","Further complete lessons","Foundations for teacher and classroom tools"],
+  "verifiedAt": "2026-12-28T21:10:08Z",
+  "version": "Alpha 0.3",
+  "phase": "Science Curriculum",
+  "priorities": ["Internal review of Alpha 0.3","Review of the Science units by educators","Tests on ordinary school computers"],
   "stages": ["Planned","Research","Prototyping","In Development","Internal Testing","Refinement","Completed","Released"],
   "releases": [
     { "id":"foundation","version":"Foundation","title":"Project Foundation","date":"2026-12-27" },
-    { "id":"alpha-0.1","version":"Alpha 0.1","title":"Application Development","date":"2026-12-28" }
+    { "id":"alpha-0.1","version":"Alpha 0.1","title":"Application Development","date":"2026-12-28" },
+    { "id":"alpha-0.2","version":"Alpha 0.2","title":"Classroom Foundations","date":"2026-12-28" },
+    { "id":"alpha-0.3","version":"Alpha 0.3","title":"Science Curriculum","date":"2026-12-28" }
   ],
   "categories": [
     { "id":"infrastructure","name":"Core infrastructure","note":"The shared foundation that lessons, projects and saved work are built on.","next":"Extend the foundation to carry more lessons." },
     { "id":"desktop","name":"Desktop application","note":"ORIGIN as an application for Windows and macOS. A first internal version runs on Windows. The macOS version has not been started.","next":"Refine the Windows version, then begin the macOS version." },
-    { "id":"experience","name":"User experience","note":"Screens, reading level and controls that suit each of three grade groups.","next":"Refine the interface after the first internal review." },
-    { "id":"students","name":"Student accounts","note":"Students create a local profile and choose their grade group. Online accounts do not exist yet.","next":"Plan how a student profile connects to a class." },
-    { "id":"teachers","name":"Teacher accounts","note":"Sign-in and an overview for teachers. Planned, not yet built.","next":"Define what teachers need first." },
-    { "id":"classrooms","name":"Classroom management","note":"Classes that students join with a code from their teacher. Planned, not yet built.","next":"Design how a class is created and joined." },
-    { "id":"assignments","name":"Assignment management","note":"Lessons that a teacher assigns and follows. Planned, not yet built.","next":"Define how a lesson becomes an assignment." },
-    { "id":"curriculum","name":"Educational curriculum","note":"Lessons for kindergarten through eighth grade, each in three reading levels. One lesson is complete from start to finish.","next":"Develop the next complete lesson." },
+    { "id":"experience","name":"User experience","note":"Three designs, each made for its grade group.","next":"Refine the designs after the internal review." },
+    { "id":"students","name":"Student accounts","note":"Students create a local profile or join a class with a code. Online accounts for the public do not exist.","next":"Prepare a school sign-in." },
+    { "id":"teachers","name":"Teacher accounts","note":"A workspace for teachers, tested internally with made-up classes. School sign-in does not exist yet.","next":"Review the workspace with teachers." },
+    { "id":"classrooms","name":"Classroom management","note":"Teachers create classes, and students join with a code. Tested internally on one computer.","next":"Test with several computers." },
+    { "id":"assignments","name":"Assignment management","note":"Teachers assign lessons and set when a class works on them. Tested internally.","next":"Refine after the internal review." },
+    { "id":"curriculum","name":"Educational curriculum","note":"Lessons for kindergarten through eighth grade. Science comes first, with one unit for each grade. The other subjects have one lesson each.","next":"Have the Science units reviewed by educators." },
     { "id":"ai","name":"Artificial intelligence","note":"AI literacy and guided coding assistance. An early prototype uses a simulated assistant. No live AI is part of the application.","next":"Define safeguards before any live assistant is built." },
     { "id":"studio","name":"ORIGIN Studio","note":"Creative programming. Students change the rules of a small game and play the result.","next":"Widen what students can create and change." },
-    { "id":"typing","name":"Typing and digital literacy","note":"Early samples for three grade groups. Typing lessons are not part of the application yet.","next":"Turn the samples into a first complete lesson." },
-    { "id":"science","name":"Science and research","note":"Observation, notes and investigation, beginning with a lesson about cells. Research tools are still early samples.","next":"Develop further investigations." },
+    { "id":"typing","name":"Typing and digital literacy","note":"A first complete typing lesson in three reading levels.","next":"Develop typing practice for each grade." },
+    { "id":"science","name":"Science and research","note":"Nine Science units, one for each grade, with observation, investigation and review.","next":"Have the units reviewed, then widen them." },
     { "id":"progress","name":"Progress tracking","note":"Finished lessons, notes and projects are saved and can be reopened.","next":"Extend the learning history to further lessons." },
     { "id":"security","name":"Security and confidentiality","note":"Protection of student work and privacy. An independent privacy review is required before any use in schools.","next":"Continue improvements and prepare the independent review." },
     { "id":"testing","name":"Testing and optimization","note":"The application is tested internally. Testing with students and teachers has not begun.","next":"Test on more computers." },
@@ -42,6 +44,14 @@
     { "id":"2026-12-28-privacy","date":"2026-12-28","release":"alpha-0.1","category":"security","title":"Student privacy and data protection","text":"Continued improvements to application security, student privacy and data protection.","status":"Completed","reached":{"security":"In Development"} },
     { "id":"2026-12-28-testing","date":"2026-12-28","release":"alpha-0.1","category":"testing","title":"First round of internal testing","text":"Saving, recovery, lesson rules, accessibility and layout were checked across three grade groups.","status":"Completed","reached":{"testing":"Internal Testing"} },
     { "id":"2026-12-28-alpha","date":"2026-12-28","release":"alpha-0.1","category":"release","title":"Alpha 0.1 completed internally","text":"The first internal version of the application is packaged for Windows. It is not available to the public.","status":"Completed","reached":{} },
-    { "id":"2026-12-28-our-purpose-film-published","date":"2026-12-28","release":"alpha-0.1","category":"release","title":"Our Purpose film published","text":"A new film for families and schools explains what ORIGIN is being built to do.","status":"Completed","reached":{} }
+    { "id":"2026-12-28-our-purpose-film-published","date":"2026-12-28","release":"alpha-0.1","category":"release","title":"Our Purpose film published","text":"A new film for families and schools explains what ORIGIN is being built to do.","status":"Completed","reached":{} },
+    { "id":"2026-12-28-three-designs-for-three-grade-groups","date":"2026-12-28","release":"alpha-0.2","category":"experience","title":"Three designs for three grade groups","text":"Kindergarten to grade 2, grades 3 to 5 and grades 6 to 8 each receive a design that suits their age.","status":"Completed","reached":{} },
+    { "id":"2026-12-28-first-lessons-in-all-six-subjects","date":"2026-12-28","release":"alpha-0.2","category":"curriculum","title":"First lessons in all six subjects","text":"Science, coding, AI literacy, typing, research and logic each have a first complete lesson, in three reading levels.","status":"Completed","reached":{"typing":"In Development"} },
+    { "id":"2026-12-28-teacher-workspace-introduced","date":"2026-12-28","release":"alpha-0.2","category":"teachers","title":"Teacher workspace introduced","text":"Teachers have their own workspace inside the application. It is tested internally with made-up classes.","status":"Completed","reached":{"teachers":"In Development"} },
+    { "id":"2026-12-28-classes-with-join-codes","date":"2026-12-28","release":"alpha-0.2","category":"classrooms","title":"Classes with join codes","text":"A teacher creates a class, shares a code and approves each student who asks to join.","status":"Completed","reached":{"classrooms":"In Development"} },
+    { "id":"2026-12-28-lessons-become-assignments","date":"2026-12-28","release":"alpha-0.2","category":"assignments","title":"Lessons become assignments","text":"Teachers assign lessons and set the class time. Students cannot change it.","status":"Completed","reached":{"assignments":"In Development"} },
+    { "id":"2026-12-28-a-science-unit-for-every-grade","date":"2026-12-28","release":"alpha-0.3","category":"science","title":"A Science unit for every grade","text":"Nine units with 45 lessons, one unit for each grade from kindergarten to grade 8. Review by educators has not begun.","status":"Completed","reached":{} },
+    { "id":"2026-12-28-privacy-and-data-protection-extended","date":"2026-12-28","release":"alpha-0.3","category":"security","title":"Privacy and data protection extended","text":"Continued improvements to application security, student privacy and data protection.","status":"Completed","reached":{} },
+    { "id":"2026-12-28-alpha-0-3-completed-internally","date":"2026-12-28","release":"alpha-0.3","category":"release","title":"Alpha 0.3 completed internally","text":"The internal version is packaged for Windows. It is not available to the public.","status":"Completed","reached":{} }
   ]
 }
