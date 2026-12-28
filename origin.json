@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "verifiedAt": "2026-12-28T21:10:08Z",
+  "verifiedAt": "2026-12-28T23:38:47Z",
   "version": "Alpha 0.3",
   "phase": "Science Curriculum",
   "priorities": ["Internal review of Alpha 0.3","Review of the Science units by educators","Tests on ordinary school computers"],
@@ -13,7 +13,7 @@
   ],
   "categories": [
     { "id":"infrastructure","name":"Core infrastructure","note":"The shared foundation that lessons, projects and saved work are built on.","next":"Extend the foundation to carry more lessons." },
-    { "id":"desktop","name":"Desktop application","note":"ORIGIN as an application for Windows and macOS. A first internal version runs on Windows. The macOS version has not been started.","next":"Refine the Windows version, then begin the macOS version." },
+    { "id":"desktop","name":"Desktop application","note":"ORIGIN as an application for Windows and macOS. Internal versions run on both.","next":"Test the macOS version on more Macs and refine both versions." },
     { "id":"experience","name":"User experience","note":"Three designs, each made for its grade group.","next":"Refine the designs after the internal review." },
     { "id":"students","name":"Student accounts","note":"Students create a local profile or join a class with a code. Online accounts for the public do not exist.","next":"Prepare a school sign-in." },
     { "id":"teachers","name":"Teacher accounts","note":"A workspace for teachers, tested internally with made-up classes. School sign-in does not exist yet.","next":"Review the workspace with teachers." },
@@ -52,6 +52,7 @@
     { "id":"2026-12-28-lessons-become-assignments","date":"2026-12-28","release":"alpha-0.2","category":"assignments","title":"Lessons become assignments","text":"Teachers assign lessons and set the class time. Students cannot change it.","status":"Completed","reached":{"assignments":"In Development"} },
     { "id":"2026-12-28-a-science-unit-for-every-grade","date":"2026-12-28","release":"alpha-0.3","category":"science","title":"A Science unit for every grade","text":"Nine units with 45 lessons, one unit for each grade from kindergarten to grade 8. Review by educators has not begun.","status":"Completed","reached":{} },
     { "id":"2026-12-28-privacy-and-data-protection-extended","date":"2026-12-28","release":"alpha-0.3","category":"security","title":"Privacy and data protection extended","text":"Continued improvements to application security, student privacy and data protection.","status":"Completed","reached":{} },
-    { "id":"2026-12-28-alpha-0-3-completed-internally","date":"2026-12-28","release":"alpha-0.3","category":"release","title":"Alpha 0.3 completed internally","text":"The internal version is packaged for Windows. It is not available to the public.","status":"Completed","reached":{} }
+    { "id":"2026-12-28-alpha-0-3-completed-internally","date":"2026-12-28","release":"alpha-0.3","category":"release","title":"Alpha 0.3 completed internally","text":"The internal version is packaged for Windows. It is not available to the public.","status":"Completed","reached":{} },
+    { "id":"2026-12-28-first-macos-version","date":"2026-12-28","release":"alpha-0.3","category":"desktop","title":"First macOS version","text":"ORIGIN runs as its own application on a Mac for the first time. It is an internal test version and is not available to the public.","status":"Completed","reached":{} }
   ]
 }
