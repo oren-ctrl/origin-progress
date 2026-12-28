@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "verifiedAt": "2026-12-28T14:13:52Z",
+  "version": "Alpha 0.1",
+  "phase": "Application Development",
+  "priorities": ["Refinement after the first internal review","Further complete lessons","Foundations for teacher and classroom tools"],
+  "stages": ["Planned","Research","Prototyping","In Development","Internal Testing","Refinement","Completed","Released"],
+  "releases": [
+    { "id":"foundation","version":"Foundation","title":"Project Foundation","date":"2026-12-27" },
+    { "id":"alpha-0.1","version":"Alpha 0.1","title":"Application Development","date":"2026-12-28" }
+  ],
+  "categories": [
+    { "id":"infrastructure","name":"Core infrastructure","note":"The shared foundation that lessons, projects and saved work are built on.","next":"Extend the foundation to carry more lessons." },
+    { "id":"desktop","name":"Desktop application","note":"ORIGIN as an application for Windows and macOS. A first internal version runs on Windows. The macOS version has not been started.","next":"Refine the Windows version, then begin the macOS version." },
+    { "id":"experience","name":"User experience","note":"Screens, reading level and controls that suit each of three grade groups.","next":"Refine the interface after the first internal review." },
+    { "id":"students","name":"Student accounts","note":"Students create a local profile and choose their grade group. Online accounts do not exist yet.","next":"Plan how a student profile connects to a class." },
+    { "id":"teachers","name":"Teacher accounts","note":"Sign-in and an overview for teachers. Planned, not yet built.","next":"Define what teachers need first." },
+    { "id":"classrooms","name":"Classroom management","note":"Classes that students join with a code from their teacher. Planned, not yet built.","next":"Design how a class is created and joined." },
+    { "id":"assignments","name":"Assignment management","note":"Lessons that a teacher assigns and follows. Planned, not yet built.","next":"Define how a lesson becomes an assignment." },
+    { "id":"curriculum","name":"Educational curriculum","note":"Lessons for kindergarten through eighth grade, each in three reading levels. One lesson is complete from start to finish.","next":"Develop the next complete lesson." },
+    { "id":"ai","name":"Artificial intelligence","note":"AI literacy and guided coding assistance. An early prototype uses a simulated assistant. No live AI is part of the application.","next":"Define safeguards before any live assistant is built." },
+    { "id":"studio","name":"ORIGIN Studio","note":"Creative programming. Students change the rules of a small game and play the result.","next":"Widen what students can create and change." },
+    { "id":"typing","name":"Typing and digital literacy","note":"Early samples for three grade groups. Typing lessons are not part of the application yet.","next":"Turn the samples into a first complete lesson." },
+    { "id":"science","name":"Science and research","note":"Observation, notes and investigation, beginning with a lesson about cells. Research tools are still early samples.","next":"Develop further investigations." },
+    { "id":"progress","name":"Progress tracking","note":"Finished lessons, notes and projects are saved and can be reopened.","next":"Extend the learning history to further lessons." },
+    { "id":"security","name":"Security and confidentiality","note":"Protection of student work and privacy. An independent privacy review is required before any use in schools.","next":"Continue improvements and prepare the independent review." },
+    { "id":"testing","name":"Testing and optimization","note":"The application is tested internally. Testing with students and teachers has not begun.","next":"Test on more computers." },
+    { "id":"release","name":"Release preparation","note":"The project page and the films are public. The application is internal, and no release date has been announced.","next":"Prepare the next internal version." }
+  ],
+  "milestones": [
+    { "id":"2026-12-27-identity","date":"2026-12-27","release":"foundation","area":"Identity","title":"ORIGIN identity established","text":"The platform receives its name and its motto: Where curiosity becomes capability.","status":"Completed","reached":{} },
+    { "id":"2026-12-27-platform","date":"2026-12-27","release":"foundation","category":"curriculum","title":"Initial educational platform defined","text":"A learning platform for kindergarten through eighth grade: who it is for, and what it will teach.","status":"Completed","reached":{"infrastructure":"Planned","desktop":"Planned","experience":"Planned","students":"Planned","teachers":"Planned","classrooms":"Planned","assignments":"Planned","curriculum":"Planned","ai":"Planned","studio":"Planned","typing":"Planned","science":"Planned","progress":"Planned","security":"Planned","testing":"Planned","release":"Planned"} },
+    { "id":"2026-12-27-branding","date":"2026-12-27","release":"foundation","area":"Identity","title":"Logo and branding approved","text":"The emblem, the wordmark and the visual direction are approved.","status":"Completed","reached":{} },
+    { "id":"2026-12-27-prototypes","date":"2026-12-27","release":"foundation","category":"curriculum","title":"Initial learning prototypes developed","text":"Internal samples for three grade groups. They test ideas and are not finished lessons.","status":"Completed","reached":{"infrastructure":"In Development","curriculum":"Prototyping","typing":"Prototyping","science":"Prototyping","experience":"Prototyping"} },
+    { "id":"2026-12-27-studio-prototype","date":"2026-12-27","release":"foundation","category":"studio","title":"First creative programming prototype","text":"An early coding environment, built for internal tests. Its assistant is simulated.","status":"Completed","reached":{"ai":"Prototyping","studio":"Prototyping"} },
+    { "id":"2026-12-27-film","date":"2026-12-27","release":"foundation","category":"release","title":"Official promotional film published","text":"The project page and the official ORIGIN film go online.","status":"Completed","reached":{"release":"In Development"} },
+    { "id":"2026-12-28-desktop","date":"2026-12-28","release":"alpha-0.1","category":"desktop","title":"Desktop application established","text":"ORIGIN runs as its own application on Windows for the first time, and works without an internet connection.","status":"Completed","reached":{"desktop":"In Development"} },
+    { "id":"2026-12-28-profiles","date":"2026-12-28","release":"alpha-0.1","category":"students","title":"Student profiles introduced","text":"Students begin with a nickname, a grade group and a color. Reading level and controls follow the grade group.","status":"Completed","reached":{"students":"In Development","experience":"In Development"} },
+    { "id":"2026-12-28-lesson","date":"2026-12-28","release":"alpha-0.1","category":"curriculum","title":"First complete lesson","text":"A cell biology lesson works from start to finish: observe, take notes, build and test.","status":"Completed","reached":{"curriculum":"In Development","science":"In Development"} },
+    { "id":"2026-12-28-studio","date":"2026-12-28","release":"alpha-0.1","category":"studio","title":"ORIGIN Studio joins the application","text":"Students can change the rules of a small game from their lesson, play it and save it.","status":"Completed","reached":{"studio":"In Development"} },
+    { "id":"2026-12-28-history","date":"2026-12-28","release":"alpha-0.1","category":"progress","title":"Saved learning history","text":"Finished lessons, notes and projects are saved, listed and ready to be reopened.","status":"Completed","reached":{"progress":"In Development"} },
+    { "id":"2026-12-28-privacy","date":"2026-12-28","release":"alpha-0.1","category":"security","title":"Student privacy and data protection","text":"Continued improvements to application security, student privacy and data protection.","status":"Completed","reached":{"security":"In Development"} },
+    { "id":"2026-12-28-testing","date":"2026-12-28","release":"alpha-0.1","category":"testing","title":"First round of internal testing","text":"Saving, recovery, lesson rules, accessibility and layout were checked across three grade groups.","status":"Completed","reached":{"testing":"Internal Testing"} },
+    { "id":"2026-12-28-alpha","date":"2026-12-28","release":"alpha-0.1","category":"release","title":"Alpha 0.1 completed internally","text":"The first internal version of the application is packaged for Windows. It is not available to the public.","status":"Completed","reached":{} }
+  ]
+}
